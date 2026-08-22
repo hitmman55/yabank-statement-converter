@@ -1,0 +1,18 @@
+[project]
+name = "yabank-converter"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pdfplumber>=0.11.10",
+]
+
+[dependency-groups]
+dev = [
+    "fpdf2>=2.8.8",
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

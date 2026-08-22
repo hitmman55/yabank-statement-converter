@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+dist/
+build/
+
+*.log
+
+# настоящие банковские выписки — никогда не коммитить
+data/
+private/
+local-data/
+real-statements/
+*_converted.xlsx
+*_converted.csv
+*_converted.json
