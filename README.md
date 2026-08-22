@@ -1,5 +1,7 @@
 # Yandex Bank Statement Converter — конвертер выписок Яндекс Банка (PDF → Excel)
 
+[![tests](https://github.com/hitmman55/yabank-statement-converter/actions/workflows/tests.yml/badge.svg)](https://github.com/hitmman55/yabank-statement-converter/actions/workflows/tests.yml)
+
 Лёгкий офлайн-конвертер банковских выписок Яндекс Банка (YABANK, Яндекс Пэй)
 из PDF в XLSX (Excel), CSV или JSON. Поддерживаются **оба вида выписок**:
 по вкладу («Сейв») и по карте (банковский счёт) — вид определяется
@@ -10,6 +12,10 @@
 (XLSX), CSV or JSON. Supports both statement kinds — savings («Сейв» deposit)
 and card account. 100% local processing: no uploads, no analytics,
 no telemetry — your banking data never leaves your computer.*
+
+Если вы искали: «конвертер выписки Яндекс Банка», «выписка Яндекс Пэй в Excel»,
+«выписка по вкладу Сейв PDF в таблицу», «выписка Яндекс Банка по карте в Excel»,
+«парсер PDF-выписки банка» — это оно.
 
 ## Что делает
 
